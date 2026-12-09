@@ -1,0 +1,19 @@
+# Glossary for the subtitle generator.
+#
+# [terms]: words fed to Whisper as a hint so it spells them right.
+# [replacements]: "heard => wanted", applied (case-insensitive, whole words) to the transcript.
+# Add a line every time you fix the same mistake twice.
+
+[terms]
+BitSpace
+Bit
+Jan
+Tamagotchi
+Kdenlive
+devlog
+
+[replacements]
+bit space => BitSpace
+bitspace => BitSpace
+# Jan's previous video uses British spelling (TRAVELLING). Whisper tends to write American spelling.
+traveling => travelling

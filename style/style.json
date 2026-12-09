@@ -1,0 +1,31 @@
+{
+  "_readme": "Single source of truth for subtitle looks. Values marked in _to_confirm are my best reading of Jan's previous video, not yet confirmed.",
+  "video": { "width": 1920, "height": 1080, "fps": 60 },
+
+  "default": {
+    "_describes": "The 'subtitle alone' case: text on screen, nothing else happening. Other layouts come later.",
+    "font_name": "Hug Me Tight",
+    "font_file": "style/fonts/HugMeTight-Regular.otf",
+    "font_size": 80,
+    "uppercase": true,
+    "color": "#FFFFFF",
+    "outline_px": 0,
+    "shadow_px": 0,
+    "alignment": 5,
+    "max_lines": 2,
+    "max_line_width_px": 800,
+    "word_fade_in_frames": 10,
+    "chunk_fade_out_frames": 15,
+    "hold_after_last_word_ms": 250,
+    "split_on_pause_ms": 600,
+    "strip_trailing_punctuation": true
+  },
+
+  "_to_confirm": [
+    "Fade units: Jan said '10' and '15'. Assumed Kdenlive FRAMES (10 frames = ~167 ms, 15 frames = 250 ms at 60 fps), not milliseconds. 10 ms would be nearly instant, but the reference screenshot shows a word caught mid-fade.",
+    "outline_px / shadow_px: no outline or shadow is visible in the reference screenshots. Assumed none.",
+    "max_line_width_px: measured from the reference screenshots (about 800 px, around 17-18 characters per line). Tune against the previous video.",
+    "hold_after_last_word_ms: how long the sentence stays after the last word before fading out. A guess, tune it.",
+    "strip_trailing_punctuation: reference shows no punctuation. Assumed commas and periods are removed; ? and ! and apostrophes are kept."
+  ]
+}
